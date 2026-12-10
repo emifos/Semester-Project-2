@@ -2,20 +2,16 @@ import { post } from "./apiClient.js";
 
 export async function registerUser(userData) {
   try {
-    const register = await post("/auth/register", userData);
-    return register;
+    return await post("/auth/register", userData);
   } catch (error) {
-    console.error(error.message);
-    throw error;
+    throw new Error(`Registration failed: ${error.message}`);
   }
 }
 
 export async function loginUser(credentials) {
   try {
-    const login = await post("/auth/login", credentials);
-    return login;
+    return await post("/auth/login", credentials);
   } catch (error) {
-    console.error(error.message);
-    throw error;
+    throw new Error(`Login failed: ${error.message}`);
   }
 }

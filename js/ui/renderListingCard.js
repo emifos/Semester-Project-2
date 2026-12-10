@@ -1,7 +1,7 @@
 export function renderListingCard(listing) {
   const card = document.createElement("div");
   card.className =
-    "listing-card max-w-xs rounded-md break-all bg-white shadow-md relative";
+    "listing-card flex flex-col h-full w-full max-w-xs rounded-md break-all bg-white shadow-md relative";
 
   const imageUrl = listing.media?.[0]?.url;
   const image = document.createElement("img");
@@ -52,11 +52,11 @@ export function renderListingCard(listing) {
 
   const title = document.createElement("h2");
   title.textContent = listing.title;
-  title.className = "text-xl font-semibold mt-3 text-text mx-1.5";
+  title.className = "text-xl font-semibold mt-3 text-text mx-1.5 line-clamp-1";
 
   const description = document.createElement("p");
   description.textContent = listing.description;
-  description.className = "text-text mb-5 text-base mx-1.5";
+  description.className = "text-text mb-5 text-base mx-1.5 line-clamp-3";
 
   sellerAndTagsContainer.appendChild(sellerInfo);
 
@@ -107,7 +107,7 @@ export function renderListingCard(listing) {
   }
 
   const buttonContainer = document.createElement("div");
-  buttonContainer.className = "flex text-center mx-1.5 mb-4";
+  buttonContainer.className = "flex text-center mx-1.5 mb-4 mt-auto";
 
   const viewMoreButton = document.createElement("a");
   viewMoreButton.textContent = "View more";

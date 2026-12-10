@@ -5,6 +5,11 @@ import { getProfile } from "./api/profiles.js";
 export async function setupHeader() {
   const headerContainer = document.getElementById("header");
 
+  if (!headerContainer) {
+    console.error("Header container not found on this page.");
+    return;
+  }
+
   const storedUser = getUser();
   const isLoggedIn = !!storedUser;
   const isProfilePage = window.location.pathname.includes("profile");
