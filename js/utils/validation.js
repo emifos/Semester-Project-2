@@ -20,7 +20,7 @@ export function isValidEmail(email) {
   if (!regex.test(trimmed)) {
     return {
       valid: false,
-      message: "Please enter a valid email adress.",
+      message: "Please enter a valid email address.",
     };
   }
 
@@ -35,9 +35,7 @@ export function isValidEmail(email) {
 }
 
 export function isValidPassword(password) {
-  const trimmed = password.trim();
-
-  if (trimmed.length < 8) {
+  if (password.length < 8) {
     return {
       valid: false,
       message: "Password must be at least 8 characters long.",

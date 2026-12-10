@@ -50,7 +50,7 @@ export function handleRegister() {
     const userData = {
       name: nameInput.value.trim(),
       email: emailInput.value.trim(),
-      password: passwordInput.value.trim(),
+      password: passwordInput.value,
     };
 
     try {

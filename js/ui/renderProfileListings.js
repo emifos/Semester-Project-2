@@ -33,7 +33,7 @@ export function renderProfileListings(listings, content) {
 
     const title = document.createElement("h3");
     title.textContent = listing.title;
-    title.className = " font-medium text-base";
+    title.className = " font-medium text-base line-clamp-1";
 
     const ends = document.createElement("p");
     ends.textContent = `Ends: ${new Date(listing.endsAt).toLocaleString()}`;
@@ -83,7 +83,7 @@ export function renderProfileBids(bids, content) {
 
     const title = document.createElement("h3");
     title.textContent = listing.title;
-    title.className = "font-medium text-base";
+    title.className = "font-medium text-base line-clamp-1";
 
     const ends = document.createElement("p");
     ends.textContent = `Ends: ${new Date(listing.endsAt).toLocaleString()}`;
@@ -134,7 +134,7 @@ export function renderProfileWins(wins, content) {
 
     const title = document.createElement("h3");
     title.textContent = listing.title;
-    title.className = "font-medium text-base";
+    title.className = "font-medium text-base line-clamp-1";
 
     const bidCount = document.createElement("p");
     const count = listing._count?.bids || listing.bids?.length || 0;
