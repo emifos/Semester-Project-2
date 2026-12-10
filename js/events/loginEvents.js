@@ -37,7 +37,7 @@ export function handleLogin() {
 
     const credentials = {
       email: emailInput.value.trim(),
-      password: passwordInput.value.trim(),
+      password: passwordInput.value,
     };
 
     try {
