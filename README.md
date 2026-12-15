@@ -2,16 +2,15 @@
 
 Valora House | Auction Web Application
 
+![Valora house landing page](images/valora-house-home.jpg)
+
 ## **Description**
 
 This project is a student-only auction web application developed as a part of the Noroff Frontend Development Semester Project 2. The application allows registered users to create auction listings, place bids using virtual credits, and manage their profiles. Visitors can browse, search, and view listings without logging in.
 
-## **Table of Contents**
+## **Live Site**
 
-- [Built With](#BuiltWith)
-- [Installation](#Installation)
-- [Usage](#Usage)
-- [Licence](#License)
+[Project Link](https://emifos.github.io/Semester-Project-2/)
 
 ## **Built With**
 
@@ -25,7 +24,9 @@ This project is a student-only auction web application developed as a part of th
 
 - Prettier
 
-## **Installation**
+## **Getting Started**
+
+### **Installation**
 
 1. Clone the repository
 
@@ -51,13 +52,15 @@ This project is a student-only auction web application developed as a part of th
 npm install
 ```
 
-5. Start development server
+### **Running**
+
+1. Start development server
 
 ```
 npm run dev
 ```
 
-6. Start the project using Live Server.
+2. Start the project using Live Server.
 
 - Open index.html using Live Server Extension
 - The site will load and connect to Noroff API automatically.
@@ -85,7 +88,5 @@ thea.n.k@hotmail.com
 Emilie Sofie Fosmo
 
 emilie.fosmo@hotmail.com
-
-[Project Link](https://emifos.github.io/Semester-Project-2/)
 
 ---
